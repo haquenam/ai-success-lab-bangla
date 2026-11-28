@@ -63,3 +63,22 @@ a:focus-visible,button:focus-visible{outline:3px solid #4F829E!important;outline
 @media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:20px}.nav .nav-links{gap:15px}.hero{padding-top:23px}}
 @media(max-width:540px){.container,.roadmap{width:calc(100% - 36px)}.nav .nav-links{width:calc(100% - 36px);flex-wrap:nowrap;overflow-x:auto;gap:16px;min-height:48px}.nav .nav-links a{flex-shrink:0}.outcome-grid,.category-grid,.learning-grid{grid-template-columns:1fr}.language-options{grid-template-columns:1fr 1fr}.hero{padding-bottom:24px}.form-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Academy typography consistency: match Cyber Lab and AI Integrator Lab. */
+body{font:16px/1.75 var(--bn)}
+[lang=en-GB]{font-family:var(--sans)}
+.brand{font-weight:400;letter-spacing:0}
+.brand .brandname{font:500 26px/1.15 var(--serif);letter-spacing:0}
+.brand .brandbn{font:400 14px/1.6 var(--bn);letter-spacing:0;margin-top:3px}
+.nav .nav-links a{font:600 14px/1.5 var(--bn);padding:12px 0;letter-spacing:0}
+.nav .nav-links .back{font-weight:400}
+.hero h1{font:500 clamp(32px,4vw,45px)/1.15 var(--serif);letter-spacing:0}
+h2,h3,.tagline{letter-spacing:0}
+.tagline{font-weight:700;line-height:1.5}
+.section h2{font:700 26px/1.45 var(--bn)}
+.form-field{font-weight:600}
+button,input,select,textarea,.result-card pre{font-family:var(--bn)}
+.back-to-top{font:600 14px/1.6 var(--bn)}
+.back-to-top[hidden]{display:none!important}
+@media(max-width:800px){.brand .brandname{font-size:22px}}
+@media(max-width:540px){.nav .nav-links a{font-size:13px}.hero h1{font-size:32px}.section h2{font-size:23px}.back-to-top{font-size:13px}}
