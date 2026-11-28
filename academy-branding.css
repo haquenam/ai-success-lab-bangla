@@ -82,3 +82,9 @@ button,input,select,textarea,.result-card pre{font-family:var(--bn)}
 .back-to-top[hidden]{display:none!important}
 @media(max-width:800px){.brand .brandname{font-size:22px}}
 @media(max-width:540px){.nav .nav-links a{font-size:13px}.hero h1{font-size:32px}.section h2{font-size:23px}.back-to-top{font-size:13px}}
+
+/* Shared Academy hero typography, November 2026. */
+.hero-copy .eyebrow{font:700 12px/1.5 var(--sans);letter-spacing:.09em;color:var(--ox);margin:0 0 12px}
+.hero h1{font:700 40px/1.45 var(--bn);color:#14263D;letter-spacing:0;margin:0 0 11px}
+@media(max-width:800px){.hero h1{font-size:32px}}
+@media(max-width:540px){.hero h1{font-size:29px}}
